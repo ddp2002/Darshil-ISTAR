@@ -5,10 +5,10 @@ public class Prac13
     {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a Radius Of Circle:");
-        double rds=sc.nextDouble();
+        double rds = sc.nextDouble();
         double PI = 3.14;
         double  area = PI * rds * rds ;
         System.out.println("Area Of Circle is " + area);
-        
+        sc.close();
     }
 }

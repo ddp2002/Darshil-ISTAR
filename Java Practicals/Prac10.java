@@ -15,6 +15,7 @@ public class Prac10
         int greatest = (n1 > n2)?(n1 > n3 ? n1 : n3) : (n2 > n3 ? n2 : n3);
         System.out.println("Greatest Number Amoung 3 Three Number:" + greatest);
 
+        sc.close();
     }
     
 }

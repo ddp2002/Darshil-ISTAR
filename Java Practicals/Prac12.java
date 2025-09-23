@@ -12,6 +12,6 @@ public class Prac12
         int area= base * height / 2;
 
         System.out.println("Area Of Triangle is " + area);
-        
+     sc.close();   
     }
 }

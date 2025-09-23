@@ -8,9 +8,6 @@ public class Pattern3
         int rows=sc.nextInt();
 
         System.out.println("Enter No Cols:");
-        int cols=sc.nextInt();
-
-
         for(int i = rows; i >= 1; i--) 
         {
             for(int j = 1; j <= i; j++) 
@@ -19,5 +16,7 @@ public class Pattern3
             }
             System.out.println();
         }
+    sc.close();
     }
+
 }
